@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.venv/
+output_detected.mp4
+best_model.pt
