@@ -74,3 +74,6 @@ output_detected.mp4
 - Если хотите использовать другие имена файлов или пути, измените константы в [main.py](/Users/raybool/Desktop/ml-fall-detected/main.py).
 - Скрипт автоматически выберет `cuda`, если она доступна, иначе будет использовать `cpu`.
 - `best_model.pt` добавлен в `.gitignore`, поэтому модель нужно хранить локально или выкладывать отдельно, например через Git LFS, релиз GitHub или облачное хранилище.
+
+
+[Ссылка для получения best-modal.pt](https://drive.google.com/file/d/1Pyldpl5B-m3PPrTRTXA0pCjVD5vNylHQ/view?usp=drive_link)
